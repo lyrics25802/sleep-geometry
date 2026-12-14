@@ -1,4 +1,4 @@
-# Sleep Geometry
+# sleep-boundary-geometry
 
 ### Why do sleep-staging models fail at the boundary?
 
@@ -122,7 +122,7 @@ N2→N3 也表现出相关模式；W→N1 仍然没有得到同样清晰的解�
 - 关键词识别审计验证的是误差类型几何，不是不确定度结论。
 - 目前没有前瞻性临床验证。不能据此宣称系统已经适合临床决策。
 
-## 给导师的两分钟阅读路线
+## 给业内人士的两分钟阅读路线
 
 如果只有两分钟，可以这样理解全文：
 
